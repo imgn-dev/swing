@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 #
 # Maintains the documentation in a checkout of the gh-pages branch, served at
-# https://imgn-dev.github.io/swing/:
+# https://imgn.dev/swing/:
 #
 #   api/snapshot/    the API documentation of the main branch, replaced as a
 #                    whole on every push to it

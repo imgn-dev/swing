@@ -1,7 +1,7 @@
 name: API docs
 
 # Publishes the API documentation of the main branch on the gh-pages branch,
-# served at https://imgn-dev.github.io/swing/api/snapshot/, replacing it on
+# served at https://imgn.dev/swing/api/snapshot/, replacing it on
 # every push to main.
 on:
   push:

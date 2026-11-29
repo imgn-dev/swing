@@ -1,6 +1,6 @@
 # swing
 
-swing is a framework for desktop applications in Swing, on Java 25, in development. The [vision](docs/vision.md) describes its principles, features and roadmap. The [API documentation](https://imgn-dev.github.io/swing/api/snapshot/) of the main branch is published on every push to it.
+swing is a framework for desktop applications in Swing, on Java 25, in development. The [vision](docs/vision.md) describes its principles, features and roadmap. The [API documentation](https://imgn.dev/swing/api/snapshot/) of the main branch is published on every push to it.
 
 ## Building
 
