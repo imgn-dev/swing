@@ -16,6 +16,7 @@ import java.io.IOException;
 import java.lang.System.Logger.Level;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.util.Collections;
 import java.util.LinkedHashMap;
 import java.util.Map;
 import java.util.function.Consumer;
@@ -128,7 +129,7 @@ public final class KeymapFile {
                     }
                 });
             }
-            return shortcuts;
+            return Collections.unmodifiableMap(shortcuts);
         } catch (IOException | TomlParseException | TomlMappingException | IllegalArgumentException e) {
             LOGGER.log(Level.WARNING, "Discarded the keymap " + file + ": " + e.getMessage());
             return Map.of();

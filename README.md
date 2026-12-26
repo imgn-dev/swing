@@ -8,7 +8,7 @@ Prerequisites:
 
 - A JDK 25 or later.
 
-The parent, `be.imgn.parent:parent:2026-11-01`, and the imgn libraries, gaia 0.1.2, inject 0.1.1 and toml 0.1.0, come from Maven Central.
+The parent, `be.imgn.parent:parent:2027-01-SNAPSHOT`, and the imgn libraries, gaia 0.3.0-SNAPSHOT, inject 0.2.2-SNAPSHOT and toml 0.3.0-SNAPSHOT, are snapshots: install each of them locally first (`./mvnw install` in its repository).
 
 Then:
 

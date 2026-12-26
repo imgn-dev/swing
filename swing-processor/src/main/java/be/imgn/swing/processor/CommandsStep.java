@@ -258,7 +258,7 @@ final class CommandsStep implements Step {
             problems.add("A stop command takes no " + String.join(", ", attributes)
                     + " attribute: it is enabled while the command it cancels runs");
         }
-        return problems;
+        return List.copyOf(problems);
     }
 
     // RESTART and SERIAL act on the tasks the command started, which a command that blocks itself never runs twice.
@@ -278,7 +278,7 @@ final class CommandsStep implements Step {
             problems.add(described + " excludes block = Block." + command.block()
                     + ", which disables the command while its task runs, so that there is no second activation");
         }
-        return problems;
+        return List.copyOf(problems);
     }
 
     private boolean checkNames(TypeElement type, Map<String, CommandInfo> commands) {

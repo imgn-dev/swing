@@ -1,6 +1,6 @@
 package be.imgn.swing.ui.internal;
 
-import be.imgn.gaia.core.time.Ticker;
+import be.imgn.gaia.core.base.Ticker;
 import be.imgn.swing.Scope;
 import be.imgn.swing.internal.DisposalScope;
 import be.imgn.swing.internal.RunningTask;

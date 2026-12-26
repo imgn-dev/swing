@@ -1,6 +1,6 @@
 package be.imgn.swing.processor;
 
-import be.imgn.gaia.core.text.NamingConvention;
+import be.imgn.gaia.core.base.NamingConvention;
 import be.imgn.gaia.processing.AnnotatedElements;
 import be.imgn.gaia.processing.ProcessingContext;
 import be.imgn.gaia.processing.SourceScope;

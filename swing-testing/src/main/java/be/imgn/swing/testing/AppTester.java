@@ -1,12 +1,12 @@
 package be.imgn.swing.testing;
 
+import be.imgn.gaia.core.base.Ticker;
 import be.imgn.gaia.core.event.EventBus;
 import be.imgn.gaia.core.platform.ApplicationDirectories;
 import be.imgn.gaia.core.platform.Platform;
 import be.imgn.gaia.core.testing.FakePlatform;
 import be.imgn.gaia.core.testing.FakeTicker;
 import be.imgn.gaia.core.testing.OperatingSystem;
-import be.imgn.gaia.core.time.Ticker;
 import be.imgn.gaia.memfs.MemoryFileSystems;
 import be.imgn.inject.Injector;
 import be.imgn.swing.Appearance;

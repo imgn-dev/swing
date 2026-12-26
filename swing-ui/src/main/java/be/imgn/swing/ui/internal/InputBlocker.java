@@ -1,6 +1,6 @@
 package be.imgn.swing.ui.internal;
 
-import be.imgn.gaia.core.time.Ticker;
+import be.imgn.gaia.core.base.Ticker;
 import be.imgn.inject.Inject;
 import be.imgn.inject.Provider;
 import be.imgn.inject.Singleton;

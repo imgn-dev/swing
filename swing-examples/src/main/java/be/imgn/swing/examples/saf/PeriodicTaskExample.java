@@ -1,6 +1,6 @@
 package be.imgn.swing.examples.saf;
 
-import be.imgn.gaia.core.time.Ticker;
+import be.imgn.gaia.core.base.Ticker;
 import be.imgn.inject.Inject;
 import be.imgn.swing.Application;
 import be.imgn.swing.Property;
